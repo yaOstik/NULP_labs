@@ -5,7 +5,7 @@ inventory = [
 "Mouse:45",
 "Webcam:10",
 "Headphones:30",
-"Laptop:5" # Дублікат товару, але з іншою партією/кількістю
+"Laptop:5"
 ]
 
 #Task_1
